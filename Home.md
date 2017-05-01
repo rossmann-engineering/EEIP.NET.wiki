@@ -4,10 +4,10 @@ Welcome to the EEIP.NET wiki!
 - Object Library with CIP-Definined Objects
 - Provides a simple way to access Ethernet/IP Devices without special knowledge about Ethernet/IP
 
-Class: EEIPClient
-Namespace: Sres.Net.EEIP
+Class: EEIPClient<br>
+Namespace: Sres.Net.EEIP<br>
 
-<b>public List<Encapsulation.CIPIdentityItem> ListIdentity()</b><br>
+# public List<Encapsulation.CIPIdentityItem> ListIdentity()
 Returns a List of Ethernet/IP Devices on the Network<br>
 
 ## Datatypes:
