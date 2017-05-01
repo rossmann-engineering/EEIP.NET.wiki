@@ -1,7 +1,7 @@
 To Register a Session to a Ethernet/IP Device
 
-Name of class: EEIPClient
-Name of Namespace: Sres.Net.EEIP
+Name of class: EEIPClient<br>
+Name of Namespace: Sres.Net.EEIP<br>
 
 <b>public UInt32 RegisterSession(UInt32 address, UInt16 port)</b><br>
 Sends a RegisterSession command to a target to initiate session<br>
