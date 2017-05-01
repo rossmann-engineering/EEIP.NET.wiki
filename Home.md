@@ -26,3 +26,9 @@ UInt32 SerialNumber1;                                    //Serial number of devi
 byte ProductNameLength;                          
 string ProductName1;                                     //Human readable description of device<br>
 byte State1;                                             //Current state of device<br>
+<br>
+<b>SocketAddress</b>
+UInt16 SIN_family;
+UInt16 SIN_port;
+UInt32 SIN_Address;
+byte[] SIN_Zero = new byte[8];
